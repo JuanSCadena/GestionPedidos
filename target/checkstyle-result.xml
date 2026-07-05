@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<checkstyle version="10.17.0">
+<file name="/Users/sebascadena/Downloads/PROYECTOCALIDAD/GestionPedidos/src/main/java/com/gestionpedidos/repository/CustomerRepository.java">
+</file>
+<file name="/Users/sebascadena/Downloads/PROYECTOCALIDAD/GestionPedidos/src/main/java/com/gestionpedidos/repository/OrderRepository.java">
+</file>
+<file name="/Users/sebascadena/Downloads/PROYECTOCALIDAD/GestionPedidos/src/main/java/com/gestionpedidos/initial/dao/PedidoDAO.java">
+</file>
+<file name="/Users/sebascadena/Downloads/PROYECTOCALIDAD/GestionPedidos/src/main/java/com/gestionpedidos/initial/servicio/GestionPedidos.java">
+<error line="3" column="41" severity="warning" message="Usar la importación con &apos;.*&apos; debería evitarse - com.gestionpedidos.initial.modelo.*." source="com.puppycrawl.tools.checkstyle.checks.imports.AvoidStarImportCheck"/>
+<error line="5" column="17" severity="warning" message="Usar la importación con &apos;.*&apos; debería evitarse - java.util.*." source="com.puppycrawl.tools.checkstyle.checks.imports.AvoidStarImportCheck"/>
+<error line="16" column="5" severity="warning" message="El tamaño del método hacerTodo es 47 líneas (máximas permitidas 30)." source="com.puppycrawl.tools.checkstyle.checks.sizes.MethodLengthCheck"/>
+</file>
+<file name="/Users/sebascadena/Downloads/PROYECTOCALIDAD/GestionPedidos/src/main/java/com/gestionpedidos/initial/modelo/Pedido.java">
+<error line="20" column="24" severity="warning" message="&apos;{&apos; en la columna 24 debería tener salto de línea después." source="com.puppycrawl.tools.checkstyle.checks.blocks.LeftCurlyCheck"/>
+<error line="21" column="31" severity="warning" message="&apos;{&apos; en la columna 31 debería tener salto de línea después." source="com.puppycrawl.tools.checkstyle.checks.blocks.LeftCurlyCheck"/>
+<error line="22" column="23" severity="warning" message="&apos;{&apos; en la columna 23 debería tener salto de línea después." source="com.puppycrawl.tools.checkstyle.checks.blocks.LeftCurlyCheck"/>
+<error line="23" column="29" severity="warning" message="&apos;{&apos; en la columna 29 debería tener salto de línea después." source="com.puppycrawl.tools.checkstyle.checks.blocks.LeftCurlyCheck"/>
+<error line="24" column="34" severity="warning" message="&apos;{&apos; en la columna 34 debería tener salto de línea después." source="com.puppycrawl.tools.checkstyle.checks.blocks.LeftCurlyCheck"/>
+<error line="25" column="40" severity="warning" message="&apos;{&apos; en la columna 40 debería tener salto de línea después." source="com.puppycrawl.tools.checkstyle.checks.blocks.LeftCurlyCheck"/>
+<error line="26" column="28" severity="warning" message="&apos;{&apos; en la columna 28 debería tener salto de línea después." source="com.puppycrawl.tools.checkstyle.checks.blocks.LeftCurlyCheck"/>
+<error line="27" column="36" severity="warning" message="&apos;{&apos; en la columna 36 debería tener salto de línea después." source="com.puppycrawl.tools.checkstyle.checks.blocks.LeftCurlyCheck"/>
+<error line="28" column="26" severity="warning" message="&apos;{&apos; en la columna 26 debería tener salto de línea después." source="com.puppycrawl.tools.checkstyle.checks.blocks.LeftCurlyCheck"/>
+<error line="29" column="32" severity="warning" message="&apos;{&apos; en la columna 32 debería tener salto de línea después." source="com.puppycrawl.tools.checkstyle.checks.blocks.LeftCurlyCheck"/>
+</file>
+<file name="/Users/sebascadena/Downloads/PROYECTOCALIDAD/GestionPedidos/src/main/java/com/gestionpedidos/initial/modelo/Cliente.java">
+<error line="16" column="24" severity="warning" message="&apos;{&apos; en la columna 24 debería tener salto de línea después." source="com.puppycrawl.tools.checkstyle.checks.blocks.LeftCurlyCheck"/>
+<error line="17" column="31" severity="warning" message="&apos;{&apos; en la columna 31 debería tener salto de línea después." source="com.puppycrawl.tools.checkstyle.checks.blocks.LeftCurlyCheck"/>
+<error line="18" column="26" severity="warning" message="&apos;{&apos; en la columna 26 debería tener salto de línea después." source="com.puppycrawl.tools.checkstyle.checks.blocks.LeftCurlyCheck"/>
+<error line="19" column="32" severity="warning" message="&apos;{&apos; en la columna 32 debería tener salto de línea después." source="com.puppycrawl.tools.checkstyle.checks.blocks.LeftCurlyCheck"/>
+<error line="20" column="26" severity="warning" message="&apos;{&apos; en la columna 26 debería tener salto de línea después." source="com.puppycrawl.tools.checkstyle.checks.blocks.LeftCurlyCheck"/>
+<error line="21" column="32" severity="warning" message="&apos;{&apos; en la columna 32 debería tener salto de línea después." source="com.puppycrawl.tools.checkstyle.checks.blocks.LeftCurlyCheck"/>
+<error line="22" column="26" severity="warning" message="&apos;{&apos; en la columna 26 debería tener salto de línea después." source="com.puppycrawl.tools.checkstyle.checks.blocks.LeftCurlyCheck"/>
+<error line="23" column="32" severity="warning" message="&apos;{&apos; en la columna 32 debería tener salto de línea después." source="com.puppycrawl.tools.checkstyle.checks.blocks.LeftCurlyCheck"/>
+</file>
+<file name="/Users/sebascadena/Downloads/PROYECTOCALIDAD/GestionPedidos/src/main/java/com/gestionpedidos/initial/modelo/Producto.java">
+<error line="14" column="23" severity="warning" message="&apos;{&apos; en la columna 23 debería tener salto de línea después." source="com.puppycrawl.tools.checkstyle.checks.blocks.LeftCurlyCheck"/>
+<error line="15" column="29" severity="warning" message="&apos;{&apos; en la columna 29 debería tener salto de línea después." source="com.puppycrawl.tools.checkstyle.checks.blocks.LeftCurlyCheck"/>
+<error line="16" column="26" severity="warning" message="&apos;{&apos; en la columna 26 debería tener salto de línea después." source="com.puppycrawl.tools.checkstyle.checks.blocks.LeftCurlyCheck"/>
+<error line="17" column="32" severity="warning" message="&apos;{&apos; en la columna 32 debería tener salto de línea después." source="com.puppycrawl.tools.checkstyle.checks.blocks.LeftCurlyCheck"/>
+<error line="18" column="26" severity="warning" message="&apos;{&apos; en la columna 26 debería tener salto de línea después." source="com.puppycrawl.tools.checkstyle.checks.blocks.LeftCurlyCheck"/>
+<error line="19" column="32" severity="warning" message="&apos;{&apos; en la columna 32 debería tener salto de línea después." source="com.puppycrawl.tools.checkstyle.checks.blocks.LeftCurlyCheck"/>
+</file>
+<file name="/Users/sebascadena/Downloads/PROYECTOCALIDAD/GestionPedidos/src/main/java/com/gestionpedidos/initial/Main.java">
+</file>
+<file name="/Users/sebascadena/Downloads/PROYECTOCALIDAD/GestionPedidos/src/main/java/com/gestionpedidos/Main.java">
+</file>
+<file name="/Users/sebascadena/Downloads/PROYECTOCALIDAD/GestionPedidos/src/main/java/com/gestionpedidos/model/Order.java">
+</file>
+<file name="/Users/sebascadena/Downloads/PROYECTOCALIDAD/GestionPedidos/src/main/java/com/gestionpedidos/model/Product.java">
+</file>
+<file name="/Users/sebascadena/Downloads/PROYECTOCALIDAD/GestionPedidos/src/main/java/com/gestionpedidos/model/Customer.java">
+</file>
+<file name="/Users/sebascadena/Downloads/PROYECTOCALIDAD/GestionPedidos/src/main/java/com/gestionpedidos/model/OrderStatus.java">
+</file>
+<file name="/Users/sebascadena/Downloads/PROYECTOCALIDAD/GestionPedidos/src/main/java/com/gestionpedidos/service/OrderService.java">
+</file>
+<file name="/Users/sebascadena/Downloads/PROYECTOCALIDAD/GestionPedidos/src/main/java/com/gestionpedidos/service/TaxCalculator.java">
+</file>
+<file name="/Users/sebascadena/Downloads/PROYECTOCALIDAD/GestionPedidos/src/main/java/com/gestionpedidos/service/CustomerService.java">
+</file>
+</checkstyle>
